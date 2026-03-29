@@ -18,13 +18,13 @@ const CONTACT_LINKS = [
     icon: '💼',
     label: 'LinkedIn',
     value: 'linkedin.com/in/sanjaikrishna',
-    href: 'https://linkedin.com/in/sanjaikrishna',
+    href: 'https://www.linkedin.com/in/sanjai-krishna-037u/',
   },
   {
     icon: '🐙',
     label: 'GitHub',
     value: 'github.com/sanjaikrishna',
-    href: 'https://github.com/sanjaikrishna',
+    href: 'https://github.com/sanjugamez7',
   },
   {
     icon: '📄',
@@ -70,11 +70,8 @@ export default function Contact() {
             collaborations. Whether you have a project in mind or just want to say
             hello — my inbox is always open.
           </p>
-          <div className="contact-big-email">
-            <a href="mailto:sanjaikrishna037@gmail.com">
-              sanjaikrishna037<br />@gmail.com
-            </a>
-          </div>
+         
+          
         </div>
 
         <div className="contact-links fade-in">
